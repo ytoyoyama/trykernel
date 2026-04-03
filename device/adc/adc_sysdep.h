@@ -5,7 +5,7 @@
 #ifndef	DEV_ADC_RP2040_H
 #define	DEV_ADC_RP2040_H
 
-/* NUmber of A/DC chanels */
+/* Number of A/DC chanels */
 #define ADC_CH_NUM  (5)
 
 /*----------------------------------------------------------------------
