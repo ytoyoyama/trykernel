@@ -123,7 +123,7 @@ ER dev_adc_read(UW unit, UW ch, UW *buf, SZ size, SZ *asize)
     EnableInt(INTNO_ADC, INTPRI_ADC);                           // 割り込み有効
     out_w(ADC_INTE, 1);
     out_w(ADC_CS, ch<<ADC_CS_AINSEL_POS|ADC_CS_EN);
-    set_w(ADC_CS, ADC_CS_STRAT_ONCE);                           // AD変換の開始
+    set_w(ADC_CS, ADC_CS_START_ONCE);                           // AD変換の開始
 
     tk_wai_flg(ll_devcb.flgid, 1, TWF_ANDW | TWF_CLR, &flgptn, TMO_FEVR); // 変換完了待ち
 
