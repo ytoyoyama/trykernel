@@ -66,7 +66,7 @@ void EnableInt( UINT intno, INT level )
     
     DI(imask);
     *(_UB*)(NVIC_IPR(intno)) = (UB)(level<<(8-INTPRI_BITWIDTH));    // 割込み優先度の設定
-    *(_UW*)(NVIC_ISER(intno)) = (0x01U << (intno % 32));            // 割り込みの有効可
+    *(_UW*)(NVIC_ISER(intno)) = (0x01U << (intno % 32));            // 割り込みの有効化
     EI(imask);
 }
 
