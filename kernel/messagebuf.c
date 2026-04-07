@@ -47,7 +47,7 @@ static void store_msg( MBFCB *mbfcb,  const void *msg, INT msgsz)
 
     src = (UB*)msg;
     dst = mbfcb->buf_wp;
-    limit = mbfcb->bufptr + mbfcb->bufsz;
+    limit = (UB*)mbfcb->bufptr + mbfcb->bufsz;
 
     *dst++ = (UB)msgsz;
     for( i = msgsz; i > 0; i--) {
@@ -68,7 +68,7 @@ static INT retrieve_msg( MBFCB *mbfcb,  const void *msg)
 
     src = mbfcb->buf_rp;
     dst = (UB*)msg;
-    limit = mbfcb->bufptr + mbfcb->bufsz;
+    limit = (UB*)mbfcb->bufptr + mbfcb->bufsz;
 
     msgsz =  *src++;
     for( i = msgsz; i > 0 ; i--) {
