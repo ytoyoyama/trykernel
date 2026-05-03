@@ -19,7 +19,7 @@ T_CTSK  ctsk_ini = {
 void initsk(INT stacd, void *exinf)
 {
     tm_com_init();                                  // シリアル通信の初期化
-    tm_putstring("Strat Try Kernel\n");
+    tm_putstring("Start Try Kernel\n");
 
     usermain();
     tk_ext_tsk();

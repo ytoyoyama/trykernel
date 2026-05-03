@@ -96,7 +96,7 @@ ER dev_i2c_open(UW unit, UINT omode)
         out_w(I2C_TX_TL(unit), 0);
         out_w(I2C_DMA_CR(unit), I2C_DMA_CR_RDMAE | I2C_DMA_CR_TDMAE);
 
-        /* 速度設定 (400Kbts)*/
+        /* 速度設定 (400Kbps)*/
         out_w(I2C_FS_SCL_HCNT(unit), 126);
         out_w(I2C_FS_SCL_LCNT(unit), 187);
         out_w(I2C_FS_SPKLEN(unit), 187/16);

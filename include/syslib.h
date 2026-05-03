@@ -65,4 +65,4 @@ extern void ClearInt( UINT intno );
 void tm_com_init(void);
 UINT tm_putstring(char* str);
 
-#endif  /* STYLIB_H */
+#endif  /* SYSLIB_H */

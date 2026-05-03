@@ -5,7 +5,7 @@
 #ifndef	DEV_ADC_RP2040_H
 #define	DEV_ADC_RP2040_H
 
-/* NUmber of A/DC chanels */
+/* Number of A/DC chanels */
 #define ADC_CH_NUM  (5)
 
 /*----------------------------------------------------------------------
@@ -25,7 +25,7 @@
 
 #define	ADC_CS_EN           (1<<0)              // Power on ADC and enable its clock.
 #define	ADC_CS_TS_EN        (1<<1)              // Power on temperature sensor.
-#define	ADC_CS_STRAT_ONCE   (1<<2)              // Start a single conversion.
+#define	ADC_CS_START_ONCE   (1<<2)              // Start a single conversion.
 #define	ADC_CS_START_MANY   (1<<3)              // Continuously perform conversions.
 #define	ADC_CS_READY        (1<<8)              // ADC is ready to start a new conversion.
 #define	ADC_CS_ERR          (1<<9)              // The most recent ADC conversion encountered an error.

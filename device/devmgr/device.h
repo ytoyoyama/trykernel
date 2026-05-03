@@ -21,6 +21,6 @@ typedef struct
 } T_DEV_DEF;
 
 #define DEV_NUM     3               /* 登録デバイス数*/
-extern T_DEV_DEF   dev_tbl[];       /* デバイ登録で―ブル*/
+extern T_DEV_DEF   dev_tbl[];       /* デバイス登録テーブル*/
 
 #endif	/* DEVICE_H */
